@@ -1,0 +1,127 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #2f2f2f;
+}
+
+/* PAGE */
+.login-page {
+  width: 95%;
+  height: 95vh;
+  margin: 20px auto;
+  background: #fff;
+  display: flex;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* LEFT IMAGE */
+.left-panel {
+  flex: 1.4;
+  background-image: url("https://images.unsplash.com/photo-1584515933487-779824d29309");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  color: white;
+  max-width: 60%;
+}
+
+.overlay h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.overlay p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  flex: 0.6;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  color: #1e88e5;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.welcome {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+label {
+  font-size: 13px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.forgot {
+  text-align: right;
+  font-size: 12px;
+  color: #1e88e5;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+/* BUTTONS */
+.signin {
+  width: 100%;
+  padding: 12px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.queue {
+  width: 100%;
+  padding: 12px;
+  background: #f5f7fa;
+  border: 1px solid #d0d7e2;
+  color: #1e88e5;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.version {
+  margin-top: 20px;
+  font-size: 12px;
+  text-align: center;
+  color: #999;
+}
+.dashboard {
+  min-height: 100vh;
+  background: #ffffff;
+  padding: 40px;
+}
+
+
+
